@@ -1,0 +1,17 @@
+# ninja log v5
+490	588	1768264030525720567	tuple_dispatch	35ec801c120d675e
+499	704	1768263309138210299	tuple_use_cases	e5e85a0805cb6083
+1	638	1768263309062269883	CMakeFiles/homogeneous_vs_heterogeneous.dir/src/homogeneous_vs_heterogeneous.cpp.o	8db39ac2d6890eb5
+2	499	1768263308930374039	CMakeFiles/tuple_use_cases.dir/src/tuple_use_cases.cpp.o	19d329051bcb7689
+494	701	1768263309134213435	tuple_apply	ad47360daf90d3b3
+1	494	1768263308918383557	CMakeFiles/tuple_apply.dir/src/tuple_apply.cpp.o	6953234446d7889a
+638	785	1768263309222144444	homogeneous_vs_heterogeneous	386bdbf24a39a0a0
+1	490	1768264030425907182	CMakeFiles/tuple_dispatch.dir/src/tuple_dispatch.cpp.o	47085f053cc7fee7
+1	435	1768264451534162388	CMakeFiles/tuple_apply.dir/src/tuple_apply.cpp.o	6953234446d7889a
+2	450	1768264451550147384	CMakeFiles/tuple_dispatch.dir/src/tuple_dispatch.cpp.o	47085f053cc7fee7
+3	465	1768264451562136132	CMakeFiles/tuple_use_cases.dir/src/tuple_use_cases.cpp.o	19d329051bcb7689
+1	540	1768264451638064868	CMakeFiles/homogeneous_vs_heterogeneous.dir/src/homogeneous_vs_heterogeneous.cpp.o	8db39ac2d6890eb5
+436	589	1768264451694012357	tuple_apply	ad47360daf90d3b3
+450	603	1768264451706001104	tuple_dispatch	35ec801c120d675e
+465	613	1768264451717989852	tuple_use_cases	e5e85a0805cb6083
+540	681	1768264451785926090	homogeneous_vs_heterogeneous	386bdbf24a39a0a0
