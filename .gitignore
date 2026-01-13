@@ -1,0 +1,21 @@
+# Ignore build and cache directories
+build/
+.cache/
+
+# Ignore CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Ignore executables
+*.o
+*.out
+*.exe
+
+# Ignore other editor or OS files
+*.swp
+*.swo
+*.bak
+.DS_Store
